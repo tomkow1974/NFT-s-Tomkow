@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tomkow NFT Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background-color: #222;
+      color: #fff;
+      padding: 40px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+    section.bio {
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    section.bio p {
+      font-size: 1.2em;
+      line-height: 1.5;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+    .gallery img {
+      width: 200px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    .contact {
+      margin: 30px 20px 50px 20px;
+    }
+    .contact a {
+      display: inline-block;
+      padding: 12px 25px;
+      background-color: #222;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background-color 0.2s;
+      margin: 5px;
+    }
+    .contact a:hover {
+      background-color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Tomkow NFT Gallery</h1>
+  </header>
+
+  <section class="bio">
+    <p>Galeria moich NFT inspirowanych światem fantasy i grą Splinterlands. Kliknij na obrazki, aby zobaczyć szczegóły.</p>
+  </section>
+
+  <section class="gallery">
+    <!-- Tutaj wklej swoje NFT -->
+    <img src="karta1.png" alt="NFT 1">
+    <img src="karta2.png" alt="NFT 2">
+    <img src="karta3.png" alt="NFT 3">
+    <!-- Dodawaj kolejne <img> dla nowych kart -->
+  </section>
+
+  <section class="contact">
+    <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+    <a href="https://splinterlands.com/@tomkow" target="_blank">Splinterlands</a>
+    <a href="https://github.com/tomkow1974" target="_blank">GitHub</a>
+  </section>
+
+</body>
+</html>
